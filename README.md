@@ -22,7 +22,7 @@ Feito com o contexto angolano em mente: suporte multi-empresa/filiais (grupos ec
 ## Instalação
 
 ```bash
-composer require angotech/rule-manager
+composer require jquembi/rule-manager
 ```
 
 Publicar a configuração e correr as migrações:

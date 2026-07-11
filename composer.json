@@ -1,5 +1,5 @@
 {
-    "name": "angotech/rule-manager",
+    "name": "jquembi/rule-manager",
     "description": "Sistema de gestão de papéis e permissões (RBAC) para Laravel, com módulo corporativo/premium de sugestão e otimização de permissões. Pensado para pequenas empresas e grupos corporativos em Angola (multi-empresa, NIF, conformidade com a Lei n.º 22/11).",
     "keywords": ["laravel", "permissions", "roles", "rbac", "acl", "angola", "gestao", "multi-tenant", "corporativo"],
     "license": "MIT",

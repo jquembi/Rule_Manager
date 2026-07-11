@@ -1,0 +1,51 @@
+{
+    "name": "angotech/rule-manager",
+    "description": "Sistema de gestão de papéis e permissões (RBAC) para Laravel, com módulo corporativo/premium de sugestão e otimização de permissões. Pensado para pequenas empresas e grupos corporativos em Angola (multi-empresa, NIF, conformidade com a Lei n.º 22/11).",
+    "keywords": ["laravel", "permissions", "roles", "rbac", "acl", "angola", "gestao", "multi-tenant", "corporativo"],
+    "license": "MIT",
+    "type": "library",
+    "homepage": "https://github.com/angotech/rule-manager",
+    "authors": [
+        {
+            "name": "AngoTech",
+            "email": "suporte@angotech.ao",
+            "homepage": "https://angotech.ao"
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "illuminate/support": "^10.0|^11.0|^12.0",
+        "illuminate/database": "^10.0|^11.0|^12.0",
+        "illuminate/auth": "^10.0|^11.0|^12.0",
+        "illuminate/console": "^10.0|^11.0|^12.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^8.0|^9.0|^10.0",
+        "phpunit/phpunit": "^10.0|^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "RuleManager\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "RuleManager\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "RuleManager\\RuleManagerServiceProvider"
+            ],
+            "aliases": {
+                "RuleManager": "RuleManager\\Facades\\RuleManager"
+            }
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

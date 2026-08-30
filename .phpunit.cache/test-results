@@ -1,0 +1,1 @@
+{"version":2,"defects":[],"times":{"RuleManager\\Tests\\PermissionOptimizerServiceTest::test_similaridade_jaccard_conjuntos_identicos":0.078,"RuleManager\\Tests\\PermissionOptimizerServiceTest::test_similaridade_jaccard_conjuntos_totalmente_diferentes":0,"RuleManager\\Tests\\PermissionOptimizerServiceTest::test_similaridade_jaccard_sobreposicao_parcial":0}}

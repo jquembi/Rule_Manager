@@ -31,6 +31,16 @@ class PermissionOptimizerServiceTest extends TestCase
         $this->assertEquals(0.5, $resultado);
     }
 
+    public function test_similaridade_jaccard_conjuntos_vazios(): void
+    {
+        $this->assertEquals(0.0, $this->chamarJaccard([], []));
+    }
+
+    public function test_similaridade_jaccard_remove_valores_duplicados(): void
+    {
+        $this->assertEquals(0.5, $this->chamarJaccard([1, 1, 2], [2, 3, 3]));
+    }
+
     protected function chamarJaccard(array $a, array $b): float
     {
         $servico = new class extends PermissionOptimizerService {

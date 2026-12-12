@@ -14,7 +14,7 @@ return new class extends Migration
             throw new \RuntimeException('Erro: a configuração rule-manager.table_names não foi publicada.');
         }
 
-        Schema::create($tableNames['empresas'], function (Blueprint $table) {
+        Schema::create($tableNames['empresas'], function (Blueprint $table) use ($tableNames) {
             $table->id();
             $table->string('nome');
             $table->string('nome_comercial')->nullable();

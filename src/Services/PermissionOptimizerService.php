@@ -226,15 +226,22 @@ class PermissionOptimizerService
     public function detectarPapeisOrfaos(?int $empresaId = null): array
     {
         $tabelaModelHasRoles = config('rule-manager.table_names.model_has_roles');
+        $tabelaPapeis = (new Role())->getTable();
+        $chavePapel = (new Role())->getKeyName();
         $colunaEmpresa = config('rule-manager.column_names.empresa_foreign_key');
 
         $query = Role::query()
-            ->leftJoin($tabelaModelHasRoles, "{$tabelaModelHasRoles}.role_id", '=', 'roles.id')
+            ->leftJoin(
+                $tabelaModelHasRoles,
+                "{$tabelaModelHasRoles}.role_id",
+                '=',
+                "{$tabelaPapeis}.{$chavePapel}"
+            )
             ->whereNull("{$tabelaModelHasRoles}.role_id")
-            ->select('roles.*');
+            ->select("{$tabelaPapeis}.*");
 
         if ($empresaId !== null) {
-            $query->where("roles.{$colunaEmpresa}", $empresaId);
+            $query->where("{$tabelaPapeis}.{$colunaEmpresa}", $empresaId);
         }
 
         return $query->get()->map(fn (Role $papel) => [
@@ -256,7 +263,7 @@ class PermissionOptimizerService
      *
      * @param class-string $modeloUtilizador Ex: App\Models\User::class
      */
-    public function sugerirNovosPapeisPorPadraoDeAcesso(?int $empresaId = null, string $modeloUtilizador = null): array
+    public function sugerirNovosPapeisPorPadraoDeAcesso(?int $empresaId = null, ?string $modeloUtilizador = null): array
     {
         $modeloUtilizador ??= config('auth.providers.users.model', 'App\\Models\\User');
 

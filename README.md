@@ -4,6 +4,16 @@ Sistema de gestão de **papéis e permissões (RBAC)** para Laravel — constru�
 
 Feito com o contexto angolano em mente: suporte multi-empresa/filiais (grupos económicos), validação de NIF (AGT), e nomenclatura em português.
 
+## Compatibilidade
+
+| Componente | Versões suportadas |
+|---|---|
+| PHP | 8.1 ou superior (a versão mínima efectiva depende da versão do Laravel instalada) |
+| Laravel / Illuminate | 10, 11, 12 e 13 |
+| Orchestra Testbench (desenvolvimento) | 8, 9, 10 e 11 |
+
+O pacote declara dependências Illuminate com a mesma faixa de versões para evitar misturas incompatíveis entre componentes do framework. A versão do pacote é determinada pelas tags Git publicadas, não por um campo `version` fixo no `composer.json`.
+
 ---
 
 ## Índice

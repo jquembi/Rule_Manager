@@ -4,7 +4,6 @@
     "keywords": ["laravel", "permissions", "roles", "rbac", "acl", "angola", "gestao", "multi-tenant", "corporativo"],
     "license": "MIT",
     "type": "library",
-    "version": "1.0.0",
     "homepage": "https://github.com/jquembi/Rule_Manager",
     "authors": [
         {
@@ -15,32 +14,32 @@
     ],
     "require": {
         "php": "^8.1",
-        "illuminate/support": "^10.0|^11.0|^12.0",
-        "illuminate/database": "^10.0|^11.0|^12.0",
-        "illuminate/auth": "^10.0|^11.0|^12.0",
-        "illuminate/console": "^10.0|^11.0|^12.0"
+        "illuminate/support": "^10.0 || ^11.0 || ^12.0 || ^13.0",
+        "illuminate/database": "^10.0 || ^11.0 || ^12.0 || ^13.0",
+        "illuminate/auth": "^10.0 || ^11.0 || ^12.0 || ^13.0",
+        "illuminate/console": "^10.0 || ^11.0 || ^12.0 || ^13.0"
     },
     "require-dev": {
-        "orchestra/testbench": "^8.0|^9.0|^10.0",
-        "phpunit/phpunit": "^10.0|^11.0"
+        "orchestra/testbench": "^8.0 || ^9.0 || ^10.0 || ^11.0",
+        "phpunit/phpunit": "^10.0 || ^11.0 || ^12.0"
     },
     "autoload": {
         "psr-4": {
-            "RuleManager\\": "src/"
+            "RuleManager\\\\": "src/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "RuleManager\\Tests\\": "tests/"
+            "RuleManager\\\\Tests\\\\": "tests/"
         }
     },
     "extra": {
         "laravel": {
             "providers": [
-                "RuleManager\\RuleManagerServiceProvider"
+                "RuleManager\\\\RuleManagerServiceProvider"
             ],
             "aliases": {
-                "RuleManager": "RuleManager\\Facades\\RuleManager"
+                "RuleManager": "RuleManager\\\\Facades\\\\RuleManager"
             }
         }
     },

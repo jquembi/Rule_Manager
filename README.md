@@ -35,12 +35,16 @@ O pacote declara dependências Illuminate com a mesma faixa de versões para evi
 composer require jquembi/rule-manager
 ```
 
-Publicar a configuração e correr as migrações:
+Publicar a configuração e executar as migrações:
 
 ```bash
 php artisan vendor:publish --tag=rule-manager-config
 php artisan migrate
 ```
+
+As migrações são carregadas automaticamente pelo Service Provider. Não é necessário publicar os ficheiros de migração para que `php artisan migrate` os execute. Se optar por publicá-los, mantenha apenas uma cópia de cada migração na aplicação.
+
+**Laravel 13:** requer PHP 8.3 ou superior. O Composer selecciona automaticamente as versões Illuminate compatíveis com a versão do Laravel instalada.
 
 Adicionar o trait ao seu model de utilizador:
 

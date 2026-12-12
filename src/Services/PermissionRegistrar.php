@@ -22,7 +22,10 @@ class PermissionRegistrar
 
     public function limparCache(): void
     {
-        $this->cache->forget(config('rule-manager.cache.chave'));
+        $chave = config('rule-manager.cache.chave');
+
+        $this->cache->forget($chave);
+        $this->cache->forget($chave.'.permissoes');
     }
 
     /**
